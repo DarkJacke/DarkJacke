@@ -1,58 +1,26 @@
-<!-- PROFILE COVER: Change the image path to replace the artwork. -->
 <p align="center">
-  <img src="assets/eclipse.svg" width="100%" alt="Two manga portraits, cherry blossoms and white spider lilies surround a star suspended between two hands." />
+  <img src="assets/nocturne.webp" width="100%" alt="Jane Doe and Shizuku beneath animated cherry blossoms" />
 </p>
-
-<h2 align="center">About me</h2>
 
 <!-- EDIT ABOUT ME: Replace the sentence below with your own introduction. -->
 <p align="center">I build useful, efficient software and enjoy experimenting with interface design, system optimization, and AI tools.</p>
 
-<p align="center">Currently working on <a href="https://github.com/DarkJacke/Dark-Optimizer">Dark Optimizer</a>.</p>
+<p align="center"><sub>Rust · Slint · Win32 API · JavaScript · Node.js</sub></p>
+
+<p align="center">─────────── ✦ ───────────</p>
+
+<h3 align="center">Currently working on <a href="https://github.com/DarkJacke/Dark-Optimizer">Dark Optimizer</a></h3>
+
+<p align="center">A native Windows 11 optimizer with verifiable tweaks and rollback.</p>
 
 <p align="center">
-  <img src="assets/focus.svg" width="430" alt="Software optimization, interface design, independent development" />
+  <a href="https://github.com/DarkJacke/Dark-Optimizer"><img width="60%" src="https://raw.githubusercontent.com/DarkJacke/Dark-Optimizer/main/brain/Attachments/ui-dashboard.png" alt="Dark Optimizer dashboard" /></a>
 </p>
 
 <p align="center">
-  <img width="100%" src="assets/manga-divider.svg" alt="" />
+  <a href="https://github.com/DarkJacke/Dark-Optimizer">Source</a> · <a href="https://github.com/DarkJacke/Dark-Optimizer/releases/latest">Download</a>
 </p>
 
-## Selected work
-
-### [Dark Optimizer](https://github.com/DarkJacke/Dark-Optimizer)
-
-A native Windows 11 utility written in Rust and Slint. It checks system settings before and after applying tweaks, with rollback for supported changes.
-
-**v1.0.0** · 47 actions · 12.9 MB executable
-
 <p align="center">
-  <a href="https://github.com/DarkJacke/Dark-Optimizer"><img width="100%" src="https://raw.githubusercontent.com/DarkJacke/Dark-Optimizer/main/brain/Attachments/ui-dashboard.png" alt="Dark Optimizer dashboard showing memory, CPU and system audit" /></a>
-</p>
-
-[Source code](https://github.com/DarkJacke/Dark-Optimizer) · [Latest release](https://github.com/DarkJacke/Dark-Optimizer/releases/latest)
-
-### Other projects
-
-| Project | Description |
-| :--- | :--- |
-| [Nikolai.bot](https://github.com/DarkJacke/Nikolai.bot) | A modified WhatsApp bot built with Node.js. Older project. |
-| [For-Your-Lover](https://github.com/DarkJacke/For-Your-Lover) | A planned collection of templates for personal dedications. |
-| [Port-Games](https://github.com/DarkJacke/Port-Games) | A fork of a collection of browser game ports. |
-
-<p align="center">
-  <img width="100%" src="assets/manga-divider.svg" alt="" />
-</p>
-
-## Tools I use
-
-<!-- EDIT TOOLS: Update these labels and the matching SVG if your stack changes. -->
-<p align="center">
-  <img width="100%" src="assets/technology.svg" alt="Rust, Slint, Win32 API, JavaScript, Node.js" />
-</p>
-
-## Activity
-
-<p align="center">
-  <a href="https://github.com/DarkJacke"><img width="100%" src="assets/activity.svg" alt="Animated calendar of public GitHub contributions" /></a>
+  <img src="assets/lycoris.webp" width="320" alt="Animated monochrome spider lilies" />
 </p>

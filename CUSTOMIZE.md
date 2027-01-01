@@ -3,24 +3,20 @@
 ## Edit the introduction
 
 1. Open `README.md` on GitHub and click the pencil icon.
-2. Find the comment `EDIT ABOUT ME`. Replace the sentence in the next `<p align="center">...</p>` block with your own words.
+2. Find the comment `EDIT ABOUT ME`. Replace the sentence in the next paragraph with your own words.
 3. Open **Preview** to check the text, then commit your changes.
 
-## Change the visual design
+## Artwork
 
-- `assets/eclipse.svg` contains the full-width manga banner. The embedded artwork also appears when reduced motion is enabled. To replace it, add your image to `assets/` and update the first `src` and `alt` in `README.md`. A 3:1 image keeps the same proportions.
-- For a still banner, add `#motion { display: none }` at the end of the banner’s `<style>` block.
-- `assets/focus.svg`: animated interest labels. Keep the `viewBox` and edit the visible `<text>` elements and its `<title>`.
-- `assets/manga-divider.svg`: decorative separators.
-- `assets/technology.svg`: technology labels. Update the text and the image's `alt` in `README.md` together.
-- `assets/activity.svg`: generated contribution calendar; changes made directly to this file will be replaced when the workflow runs.
+- `assets/nocturne.webp` is the approved animated banner, using the original character illustrations and cherry blossom GIF.
+- `assets/lycoris.webp` is the original animated flower illustration converted to WebP.
+- To replace either, upload a new image to `assets/` and update the corresponding image path and alt text in `README.md`.
+- The earlier animated SVG graphics remain in the repository as optional assets.
 
-The palette is black and graphite (`#090909`, `#201D29`), off-white (`#E5E5E5`), violet (`#8064B5`, `#B58EE8`) and crimson (`#A51D35`).
+## Projects
 
-## Refresh the contribution calendar
+Edit the featured project link, description and screenshot in the README. Use **Customize your pins** on your GitHub profile to choose which repositories appear below the README.
 
-The calendar initially uses a snapshot of the public profile. The workflow **Refresh contribution calendar** builds a new SVG once a week from GitHub's contribution data, with no personal access token required. You can also run it on the default branch from **Actions → Refresh contribution calendar → Run workflow**. Repository Actions must be enabled and its `GITHUB_TOKEN` must be allowed to write repository contents.
+## Optional contribution graphic
 
-## Change projects
-
-Edit the links and descriptions under `Selected work`. Keep links to the actual repositories, and describe forks and work in progress as such.
+GitHub already displays your native contributions calendar below your profile README. The custom calendar and generator are retained in this repository. To show the graphic, add `![Public contributions](assets/activity.svg)` to your README and manually run the **Refresh contribution calendar** workflow from the default branch. Repository Actions must be enabled and its `GITHUB_TOKEN` must be allowed to write repository contents.
