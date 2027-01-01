@@ -1,18 +1,18 @@
 <!-- PROFILE COVER: Change the image path to replace the artwork. -->
-<table>
-  <tr>
-    <td width="43%" align="center" valign="middle">
-      <img src="assets/darkjack-cover.gif" width="352" alt="Darkjack manga cover: a rainy city in black, violet and red" />
-    </td>
-    <td width="57%" valign="middle">
-      <h2>About me</h2>
-      <!-- EDIT ABOUT ME: Replace the sentence below with your own introduction. -->
-      <p>I build useful, efficient software and enjoy experimenting with interface design, system optimization, and AI tools.</p>
-      <img src="assets/focus.svg" width="100%" alt="Software optimization, interface design, independent development" />
-      <p>Currently working on <a href="https://github.com/DarkJacke/Dark-Optimizer">Dark Optimizer</a>.</p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/eclipse.svg" width="100%" alt="Two manga portraits, cherry blossoms and white spider lilies surround a star suspended between two hands." />
+</p>
+
+<h2 align="center">About me</h2>
+
+<!-- EDIT ABOUT ME: Replace the sentence below with your own introduction. -->
+<p align="center">I build useful, efficient software and enjoy experimenting with interface design, system optimization, and AI tools.</p>
+
+<p align="center">Currently working on <a href="https://github.com/DarkJacke/Dark-Optimizer">Dark Optimizer</a>.</p>
+
+<p align="center">
+  <img src="assets/focus.svg" width="430" alt="Software optimization, interface design, independent development" />
+</p>
 
 <p align="center">
   <img width="100%" src="assets/manga-divider.svg" alt="" />

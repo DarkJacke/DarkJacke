@@ -3,12 +3,13 @@
 ## Edit the introduction
 
 1. Open `README.md` on GitHub and click the pencil icon.
-2. Find the comment `EDIT ABOUT ME`. Replace the sentence in the next `<p>...</p>` block with your own words.
+2. Find the comment `EDIT ABOUT ME`. Replace the sentence in the next `<p align="center">...</p>` block with your own words.
 3. Open **Preview** to check the text, then commit your changes.
 
 ## Change the visual design
 
-- `assets/darkjack-cover.gif`: animated manga artwork in the cover panel. Replace the file or change the image path in `README.md`.
+- `assets/eclipse.svg` contains the full-width manga banner. The embedded artwork also appears when reduced motion is enabled. To replace it, add your image to `assets/` and update the first `src` and `alt` in `README.md`. A 3:1 image keeps the same proportions.
+- For a still banner, add `#motion { display: none }` at the end of the banner’s `<style>` block.
 - `assets/focus.svg`: animated interest labels. Keep the `viewBox` and edit the visible `<text>` elements and its `<title>`.
 - `assets/manga-divider.svg`: decorative separators.
 - `assets/technology.svg`: technology labels. Update the text and the image's `alt` in `README.md` together.
