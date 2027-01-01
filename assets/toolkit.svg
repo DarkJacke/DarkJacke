@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="556" height="60" viewBox="0 0 556 60" role="img" aria-labelledby="t">
+  <title id="t">Rust, Slint, Win32 API, JavaScript and Node.js</title>
+  <style>
+    .label{font:500 12px system-ui,sans-serif;fill:#354957;text-anchor:middle}
+    .icon{fill:none;stroke:#526e7e;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+    .mono{fill:#435e6e;font:700 12px system-ui,sans-serif;text-anchor:middle}
+    .dot{fill:#769ba5;opacity:.75}
+    .rule{stroke:#8fa5ae;opacity:.26}
+    @media(prefers-color-scheme:dark){.label{fill:#c7d6dc}.icon{stroke:#a1c0ca}.mono{fill:#c1d8df}.dot{fill:#a1c0ca}.rule{stroke:#a1c0ca}}
+  </style>
+  <g transform="translate(56 17)">
+    <path class="icon" d="M-4-11 0-14 4-11 8-11 9-7 13-4 12 0 13 4 9 7 8 11 4 11 0 14 -4 11 -8 11 -9 7 -13 4 -12 0 -13-4 -9-7 -8-11Z"/>
+    <circle r="9.2" class="icon"/>
+    <text class="mono" y="4.2">R</text>
+    <text class="label" y="34">Rust</text>
+  </g>
+  <g transform="translate(167 17)">
+    <circle r="13" class="icon"/>
+    <path class="icon" d="M-8 4c4-2 6-10 9-10 4 0 6 6 7 10M-8-2c4 4 7 9 10 8 2 0 4-4 6-8"/>
+    <text class="label" y="34">Slint</text>
+  </g>
+  <g transform="translate(278 17)">
+    <g class="icon">
+      <path d="M-12-10-1-12V-1h-11zM2-12l10-2v13H2zM-12 2h11v11l-11-3zM2 2h10v13L2 13z"/>
+    </g>
+    <text class="label" y="34">Win32 API</text>
+  </g>
+  <g transform="translate(389 17)">
+    <rect class="icon" x="-12" y="-12" width="24" height="24" rx="2.5"/>
+    <text class="mono" x="1" y="4">JS</text>
+    <text class="label" y="34">JavaScript</text>
+  </g>
+  <g transform="translate(500 17)">
+    <path class="icon" d="M0-14 12-7v14L0 14-12 7V-7Z"/>
+    <text class="mono" x=".5" y="4">JS</text>
+    <text class="label" y="34">Node.js</text>
+  </g>
+  <g class="dot"><circle cx="111.5" cy="17" r="1.6"/><circle cx="222.5" cy="17" r="1.6"/><circle cx="333.5" cy="17" r="1.6"/><circle cx="444.5" cy="17" r="1.6"/></g>
+</svg>

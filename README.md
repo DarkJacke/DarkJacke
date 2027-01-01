@@ -5,9 +5,13 @@
 <!-- EDIT ABOUT ME: Replace the sentence below with your own introduction. -->
 <p align="center">I build useful, efficient software and enjoy experimenting with interface design, system optimization, and AI tools.</p>
 
-<p align="center"><sub>Rust · Slint · Win32 API · JavaScript · Node.js</sub></p>
+<p align="center">
+  <img src="assets/toolkit.svg" width="500" alt="Rust · Slint · Win32 API · JavaScript · Node.js" />
+</p>
 
-<p align="center">─────────── ✦ ───────────</p>
+<p align="center">
+  <img src="assets/blossom-divider.svg" width="480" alt="" />
+</p>
 
 <h3 align="center">Currently working on <a href="https://github.com/DarkJacke/Dark-Optimizer">Dark Optimizer</a></h3>
 

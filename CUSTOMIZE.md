@@ -11,6 +11,8 @@
 - `assets/nocturne.webp` is the approved animated banner, using the original character illustrations and cherry blossom GIF.
 - `assets/lycoris.webp` is the original animated flower illustration converted to WebP.
 - To replace either, upload a new image to `assets/` and update the corresponding image path and alt text in `README.md`.
+- `assets/toolkit.svg` contains the technology icons and labels. Edit its SVG text and paths to change the toolkit; also update the README alt text.
+- `assets/blossom-divider.svg` is the transparent floral and celestial divider. Both SVGs are hosted locally in this repository and adapt to light and dark color schemes.
 - The earlier animated SVG graphics remain in the repository as optional assets.
 
 ## Projects
